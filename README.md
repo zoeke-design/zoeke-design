@@ -16,7 +16,7 @@
 
 | 仓库 | 简介 |
 | --- | --- |
-| [webpage-detail-optimization](https://github.com/kkkkzr0829/webpage-detail-optimization) | 一个通用的网页细节优化 Skill，结合网站目标、视觉参考和设计反馈，帮你把信息结构、视觉规范、组件和交互打磨到位。 |
+| [webpage-detail-optimization](https://github.com/zoeke-design/webpage-detail-optimization) | 一个通用的网页细节优化 Skill，结合网站目标、视觉参考和设计反馈，帮你把信息结构、视觉规范、组件和交互打磨到位。 |
 
 欢迎随便逛逛，有想法或建议随时提 Issue，一起交流设计和 AI 的新玩法。
 
