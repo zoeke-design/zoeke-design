@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi，我是 Zoe 👋
 
-<!--
-**kkkkzr0829/kkkkzr0829** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**视觉设计 · 营销创意 · AI 工作流**
 
-Here are some ideas to get you started:
+平时主要做视觉设计和营销内容，涵盖网站界面与广告创意。很喜欢折腾 AI，也在把日常积累的设计经验一步步做成可复用的工作流和 Agent Skill，希望这些小工具能帮到同样爱做东西的你。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 我在做什么
+
+| 方向 | 具体在做的事 |
+| --- | --- |
+| 网站界面设计 | 打磨信息层级、排版细节和组件规范，让页面既好看又好用 |
+| 广告与营销视觉 | 负责活动视觉与广告创意，在审美表达和转化效果之间找平衡 |
+| AI 设计工作流 | 把设计走查、视觉对齐和迭代步骤拆解成顺手的 Agent Skill |
+
+## 开源与分享
+
+| 仓库 | 简介 |
+| --- | --- |
+| [webpage-detail-optimization](https://github.com/kkkkzr0829/webpage-detail-optimization) | 一个通用的网页细节优化 Skill，结合网站目标、视觉参考和设计反馈，帮你把信息结构、视觉规范、组件和交互打磨到位。 |
+
+欢迎随便逛逛，有想法或建议随时提 Issue，一起交流设计和 AI 的新玩法。
+
+
+
+
+
+
+
+
+
+
+
+
+
+
